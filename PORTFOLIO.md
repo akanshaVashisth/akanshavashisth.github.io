@@ -1,7 +1,7 @@
 # Portfolio redesign
 
-The new homepage is a dependency-free static HTML file, compatible with the existing Jekyll GitHub Pages build. Open `index.html` directly in a browser for a local preview. The prior Jekyll homepage remains at `/legacy/` after deployment; `_posts`, `img`, `knit`, the original about page and other original content are unchanged.
+The static, dependency-free homepage works with the existing GitHub Pages Jekyll build. Open index.html directly to preview. The original Jekyll homepage remains at /legacy/ after deployment; original UBC posts, images and resources are preserved.
 
-The current branch is for review only. Do not merge or trigger a Pages deployment until Akansha approves. The existing workflow deploys on pushes to master and is intentionally unchanged.
+Revision 2: a compact, playful personal homepage with six accessible tabs (Home, Writing, Projects, Products, Work, About), searchable draft writing, independent product showcase, conceptual request demo, and light/dark themes. Professional work focuses on Enable and Electronic Arts. The UBC archive is in Projects.
 
-Review employer descriptions, title and draft engineering notes before publication. The backend design study is conceptual rather than an employment claim. The graphics are conceptual/illustrative and do not represent actual employer architecture or metrics.
+Do not merge or deploy without Akansha's approval. Review the draft essays, product description, and professional copy before publication. Conceptual illustrations are not employer architecture or real measurements.
