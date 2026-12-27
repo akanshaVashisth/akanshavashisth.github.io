@@ -18,13 +18,15 @@
  .intro .portrait{float:right;width:210px;margin:1px 0 18px 31px}.portrait img{display:block;width:100%;height:auto;border-radius:3px}.intro::after{content:"";display:block;clear:both}
 @media(max-width:600px){.intro .portrait{float:none;width:min(100%,220px);margin:0 0 22px}.intro .place-line{margin-bottom:19px}}
 .cycle-memory{margin:17px 0 22px;width:min(100%,225px)}.cycle-memory img{display:block;width:100%;height:auto;border-radius:3px}.cycle-memory figcaption{font-size:12px;color:var(--muted);margin-top:7px}.book-list{max-width:690px}.book-list article{border-top:1px solid var(--line);padding:17px 0}.book-list article:last-child{border-bottom:1px solid var(--line)}.book-list h2{font-size:19px;font-weight:550;margin-bottom:4px}.book-list p{color:var(--muted);font-size:15px}
+/* Photography: keep each original aspect ratio. */
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.photo-column{display:grid;gap:16px;min-width:0}.photo-grid a{display:block;border-radius:3px;overflow:hidden}.photo-grid img{display:block;width:100%;height:auto}.photo-grid a:hover{outline:1px solid var(--accent);outline-offset:3px}@media(max-width:600px){.photo-grid{grid-template-columns:1fr;gap:12px}.photo-column{gap:12px}}
 </style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a><div class="shell">
 <header class="masthead"><a class="brand" data-go="home" href="#home">Akansha Vashisth</a><div class="toplinks"><a href="https://github.com/akanshaVashisth">GitHub</a><a href="https://www.linkedin.com/in/akanshavashisth/">LinkedIn</a><a href="mailto:akanshavashisth@gmail.com">Say hi</a><button class="theme" id="theme" aria-label="Switch theme">☾</button></div></header>
 <nav class="tabs" role="tablist" aria-label="Portfolio">
-<button class="tab" role="tab" id="tab-home" aria-controls="home" aria-selected="true" data-tab="home">Home</button><button class="tab" role="tab" id="tab-products" aria-controls="products" aria-selected="false" data-tab="products">Products</button><button class="tab" role="tab" id="tab-books" aria-controls="books" aria-selected="false" data-tab="books">Books</button><button class="tab" role="tab" id="tab-writing" aria-controls="writing" aria-selected="false" data-tab="writing">Writing</button><button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" data-tab="projects">Projects</button><button class="tab" role="tab" id="tab-work" aria-controls="work" aria-selected="false" data-tab="work">Work</button><button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="false" data-tab="about">About</button>
+<button class="tab" role="tab" id="tab-home" aria-controls="home" aria-selected="true" data-tab="home">Home</button><button class="tab" role="tab" id="tab-products" aria-controls="products" aria-selected="false" data-tab="products">Products</button><button class="tab" role="tab" id="tab-books" aria-controls="books" aria-selected="false" data-tab="books">Books</button><button class="tab" role="tab" id="tab-photography" aria-controls="photography" aria-selected="false" data-tab="photography">Photography</button><button class="tab" role="tab" id="tab-writing" aria-controls="writing" aria-selected="false" data-tab="writing">Writing</button><button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" data-tab="projects">Projects</button><button class="tab" role="tab" id="tab-work" aria-controls="work" aria-selected="false" data-tab="work">Work</button><button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="false" data-tab="about">About</button>
 </nav>
 <main id="main">
 <section id="home" class="panel" role="tabpanel" aria-labelledby="tab-home">
@@ -58,14 +60,23 @@
 <div class="heading"><h1>Books</h1><p>A little bookshelf of titles from my reading list.</p></div>
 <div class="book-list"><article><h2>Atomic Habits</h2><p>James Clear</p></article>
 <article><h2>Deep Work</h2><p>Cal Newport</p></article>
+<article><h2>The Practice: Shipping Creative Work</h2><p>Seth Godin</p></article>
 <article><h2>The Power of Unwavering Focus</h2><p>Dandapani</p></article>
 <article><h2>Becoming</h2><p>Michelle Obama</p></article>
 <article><h2>Project Hail Mary</h2><p>Andy Weir</p></article>
 <article><h2>The Creative Act: A Way of Being</h2><p>Rick Rubin</p></article>
 <article><h2>The Last Lecture</h2><p>Randy Pausch with Jeffrey Zaslow</p></article>
 <article><h2>Ikigai</h2><p>Héctor García and Francesc Miralles</p></article>
-<article><h2>The Practice: Shipping Creative Work</h2><p>Seth Godin</p></article>
 <article><h2>Tell Me Your Dreams</h2><p>Sidney Sheldon</p></article></div>
+</section>
+<section id="photography" class="panel" role="tabpanel" aria-labelledby="tab-photography" hidden>
+<div class="heading"><h1>Photography</h1></div>
+<div class="photo-grid">
+<div class="photo-column"><a href="img/photography/by-the-water.webp" target="_blank" rel="noopener" aria-label="Open larger photo: A sandy path framed by palms, with boats floating on turquoise water"><img src="img/photography/by-the-water.webp" alt="A sandy path framed by palms, with boats floating on turquoise water" width="2048" height="2048" loading="lazy" decoding="async"></a>
+<a href="img/photography/through-the-willows.webp" target="_blank" rel="noopener" aria-label="Open larger photo: Willow branches hanging over a street with a red gate beyond"><img src="img/photography/through-the-willows.webp" alt="Willow branches hanging over a street with a red gate beyond" width="2048" height="1365" loading="lazy" decoding="async"></a></div>
+<div class="photo-column"><a href="img/photography/tower-and-temple.webp" target="_blank" rel="noopener" aria-label="Open larger photo: Tokyo Tower rising behind a traditional temple roof beneath cloudy skies"><img src="img/photography/tower-and-temple.webp" alt="Tokyo Tower rising behind a traditional temple roof beneath cloudy skies" width="2048" height="1365" loading="lazy" decoding="async"></a>
+<a href="img/photography/tower-through-the-trees.webp" target="_blank" rel="noopener" aria-label="Open larger photo: Tokyo Tower framed by trees and a shadowed path"><img src="img/photography/tower-through-the-trees.webp" alt="Tokyo Tower framed by trees and a shadowed path" width="1365" height="2048" loading="lazy" decoding="async"></a></div>
+</div>
 </section>
 <section id="writing" class="panel" role="tabpanel" aria-labelledby="tab-writing" hidden><div class="heading"><h1>Writing</h1><p>My older writing from university. I’ll add new posts as I write them.</p></div><div class="list"><div class="writing-controls"><input type="search" id="writing-search" placeholder="Search writing" aria-label="Search writing"></div><div id="article-list" class="writing-list"><details><summary>Embrace the risks and power <small>2019</small></summary><div class="detail"><p>On surveillance, data products and customer confidentiality.</p><a href="https://akanshavashisth.github.io/knit/privacy.html">Read the original →</a></div></details><details><summary>Open Source <small>From the archive</small></summary><div class="detail"><p>Early notes on surveillance and privacy.</p><a href="https://github.com/akanshaVashisth/akanshavashisth.github.io/blob/2a38d199611694d0ebe11ad6b30ee7fc5808e0a4/_posts/open-source.md">Read the original →</a></div></details></div><p class="empty" id="writing-empty" hidden>No matching pieces.</p></div></section>
 <section id="projects" class="panel" role="tabpanel" aria-labelledby="tab-projects" hidden><div class="heading"><h1>Projects</h1><p>A few things I built during my Master's at UBC, kept here from the first version of this website.</p></div><div class="list">
