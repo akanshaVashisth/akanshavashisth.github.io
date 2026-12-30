@@ -117,13 +117,21 @@
 @media(max-width:600px){#photography .photo-story{width:calc(100vw - 40px)}#photography .photo-scene{min-height:108svh}#photography .photo-stage{top:4svh;height:92svh}#photography .photo-frame{gap:15px}#photography .photo-frame img{max-height:65svh}#photography .photo-caption{padding:0;gap:10px}#photography .photo-caption p{font-size:12px}}
 @media(max-height:500px) and (orientation:landscape){#photography .photo-scene{min-height:125svh}#photography .photo-stage{height:96svh;top:2svh;padding:5px 0}#photography .photo-frame{gap:6px}#photography .photo-frame img{max-height:60svh}#photography .photo-caption h2{font-size:17px}}
 @media(prefers-reduced-motion:reduce){#photography .photo-scene{min-height:0;padding:25px 0}#photography .photo-stage{position:static;height:auto;display:block;padding:0}#photography .photo-frame{transform:none!important;opacity:1!important}#photography .photo-frame img{max-height:75svh}}
+/* Talks: an editorial record of speaking engagements. */
+#talks .talk-entry{max-width:720px;padding:24px 0;border-top:1px solid var(--line)}
+#talks .talk-meta{font-size:14px;color:var(--muted);margin-bottom:8px}
+#talks .talk-entry h2{font-size:clamp(24px,4vw,31px);letter-spacing:-.035em;margin-bottom:10px}
+#talks .talk-entry p{max-width:620px}
+#talks .talk-entry figure{margin:24px 0 0}
+#talks .talk-entry img{display:block;width:100%;height:auto;border-radius:5px}
+#talks .talk-entry figcaption{color:var(--muted);font-size:13px;margin-top:7px}
 </style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a><div class="shell">
 <header class="masthead"><a class="brand" data-go="home" href="./">Akansha Vashisth</a><div class="toplinks"><a href="https://github.com/akanshaVashisth">GitHub</a><a href="https://www.linkedin.com/in/akanshavashisth/">LinkedIn</a><a href="mailto:akanshavashisth@gmail.com">Say hi</a><button class="theme" id="theme" aria-label="Switch theme">☾</button></div></header>
 <nav class="tabs" role="tablist" aria-label="Portfolio">
-<button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" data-tab="projects">Projects</button><button class="tab" role="tab" id="tab-books" aria-controls="books" aria-selected="false" data-tab="books">Books</button><button class="tab" role="tab" id="tab-photography" aria-controls="photography" aria-selected="false" data-tab="photography">Photography</button><button class="tab" role="tab" id="tab-writing" aria-controls="writing" aria-selected="false" data-tab="writing">Writing</button><button class="tab" role="tab" id="tab-work" aria-controls="work" aria-selected="false" data-tab="work">Work</button>
+<button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" data-tab="projects">Projects</button><button class="tab" role="tab" id="tab-books" aria-controls="books" aria-selected="false" data-tab="books">Books</button><button class="tab" role="tab" id="tab-photography" aria-controls="photography" aria-selected="false" data-tab="photography">Photography</button><button class="tab" role="tab" id="tab-writing" aria-controls="writing" aria-selected="false" data-tab="writing">Writing</button><button class="tab" role="tab" id="tab-talks" aria-controls="talks" aria-selected="false" data-tab="talks">Talks</button><button class="tab" role="tab" id="tab-work" aria-controls="work" aria-selected="false" data-tab="work">Work</button>
 </nav>
 <main id="main">
 <section id="home" class="panel" aria-labelledby="profile-title">
@@ -368,6 +376,10 @@ def valid(cards):
 <nav><a href="#writing">← All writing</a></nav></article></section>
 
 
+<section id="talks" class="panel" role="tabpanel" aria-labelledby="tab-talks" hidden>
+<div class="heading"><h1>Talks</h1></div>
+<article class="talk-entry"><div class="talk-meta"><time datetime="2019">2019</time> · University of British Columbia · Vancouver, Canada</div><h2>Data Science for Urban Planning</h2><p>I gave a data science talk to the urban planning cohort at UBC in 2019.</p><figure><img src="img/talks/ubc-data-science-2019.webp" alt="Akansha presenting to the UBC urban planning cohort in a classroom" width="2047" height="1174" loading="lazy" decoding="async"><figcaption>Speaking at UBC, 2019.</figcaption></figure></article>
+</section>
 <section id="work" class="panel" role="tabpanel" aria-labelledby="tab-work" hidden><div class="heading"><h1>Work</h1><p>Backend, platform and data engineering. A little of what I've done professionally.</p></div>
 <article class="work-block"><h2>Enable</h2><p class="role">Founding engineer</p><p>I helped build a new data platform from its earliest stages. I worked across orchestration, infrastructure, CI/CD, developer tooling and reliability — from the architectural decisions to the implementation and operation.</p><details><summary>What I worked on</summary><div class="detail"><ul><li>Metadata-driven orchestration to make workloads reusable and configurable.</li><li>Infrastructure as code and deployment automation across environments.</li><li>Validation, observability and reliability for production workloads.</li></ul><p>Technologies included Python, Snowflake, Terraform, Azure and GitHub Actions. Internal designs and metrics are intentionally omitted.</p></div></details></article>
 <article class="work-block"><h2>Electronic Arts</h2><p class="role">Engineering · four years</p><p>I worked on large-scale game telemetry and data systems, including distributed processing, orchestration, and making event data usable and trustworthy for downstream consumers.</p><details><summary>What I worked on</summary><div class="detail"><ul><li>Distributed processing and workflow orchestration.</li><li>Data lineage, contracts and quality.</li><li>Production reliability as event schemas and workloads evolved.</li></ul><p>Technologies included Spark, Airflow and dbt. No game-specific architecture or confidential metrics are included.</p></div></details></article>
