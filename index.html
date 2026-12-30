@@ -6,6 +6,7 @@
 <meta name="description" content="Akansha Vashisth — software engineer working across backend, infrastructure and data.">
 <meta name="color-scheme" content="light dark">
 <title>Akansha Vashisth</title>
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
 <script>try{let t=localStorage.getItem('av-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
 <style>
 :root{color-scheme:light;--bg:#faf9f5;--ink:#292b28;--muted:#696b66;--line:#dbdcd3;--accent:#275c78;--active:#efeee8}
@@ -20,6 +21,77 @@
 .cycle-memory{margin:17px 0 22px;width:min(100%,225px)}.cycle-memory img{display:block;width:100%;height:auto;border-radius:3px}.cycle-memory figcaption{font-size:12px;color:var(--muted);margin-top:7px}.book-list{max-width:690px}.book-list article{border-top:1px solid var(--line);padding:17px 0}.book-list article:last-child{border-bottom:1px solid var(--line)}.book-list h2{font-size:19px;font-weight:550;margin-bottom:4px}.book-list p{color:var(--muted);font-size:15px}
 /* Photography: keep each original aspect ratio. */
 .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.photo-column{display:grid;gap:16px;min-width:0}.photo-grid a{display:block;border-radius:3px;overflow:hidden}.photo-grid img{display:block;width:100%;height:auto}.photo-grid a:hover{outline:1px solid var(--accent);outline-offset:3px}@media(max-width:600px){.photo-grid{grid-template-columns:1fr;gap:12px}.photo-column{gap:12px}}
+
+/* Products and writing: scoped editorial layouts. */
+#products .product-feature{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;padding:30px 0}
+#products .product-feature:last-child{border-bottom:1px solid var(--line)}
+#products .product-feature h2{font-size:23px;margin-bottom:8px}
+#products .product-feature p{font-size:15px;margin-bottom:15px;line-height:1.7}
+#products .product-link{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:7px;padding:6px 12px;text-decoration:none;font-size:14px;font-weight:550}
+#products .product-link:hover{background:var(--active);border-color:var(--accent)}
+#products .product-preview{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--active)}
+#products a.product-preview{display:block;transition:transform .2s ease}
+#products a.product-preview:hover{transform:translateY(-2px)}
+#products .product-preview img{display:block;width:100%;height:auto}
+#products .preview-caption{font-size:11px;color:var(--muted);padding:7px 12px;border-top:1px solid var(--line);display:block;text-decoration:none}
+#products .mini-demo{padding:16px;display:grid;justify-items:center;gap:9px}
+#products .timer-demo{background:linear-gradient(140deg,#e8eee2,#f4f2e9);color:#344b3c}
+:root[data-theme=dark] #products .timer-demo{background:linear-gradient(140deg,#263b30,#303a32);color:#dbe9d8}
+#products .timer-face{display:grid;place-content:center;text-align:center;width:112px;height:112px;border:3px solid currentColor;border-radius:50%;font-variant-numeric:tabular-nums;font-size:28px;letter-spacing:-1px}
+#products .timer-face small{font-size:12px;letter-spacing:0}
+#products .demo-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#products .mini-demo button{border:1px solid currentColor;background:transparent;border-radius:6px;font-size:12px;padding:5px 10px}
+#products .mini-demo button:hover{opacity:.7}
+#products .json-demo{justify-items:stretch;background:var(--active)}
+#products .json-demo textarea{width:100%;min-height:82px;resize:vertical;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:8px;font:12px/1.5 ui-monospace,monospace}
+#products .json-demo label,#products .mini-demo output{font-size:12px}
+#products .json-demo output{min-height:20px;color:var(--muted)}
+#writing .writing-index{max-width:590px;margin:0 auto}
+#writing .writing-year{font-size:17px;font-weight:550;margin:26px 0 8px;color:var(--muted)}
+#writing .writing-entry{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+#writing .writing-entry time,#writing .writing-entry .date{font-size:13px;color:var(--muted)}
+#writing .writing-entry a{color:var(--ink);text-decoration-color:var(--line);text-decoration-thickness:1px}
+#writing .writing-entry a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+#writing .essay{max-width:610px;margin:0 auto}
+#writing .essay h1{font-size:32px;margin:18px 0 8px}
+#writing .essay .essay-meta{color:var(--muted);font-size:13px;margin-bottom:25px}
+#writing .essay p{margin:13px 0;line-height:1.82}
+#writing .essay h2{margin:28px 0 9px;font-size:21px}
+#writing .essay .takeaway{border-left:3px solid var(--accent);padding:12px 16px;background:var(--active);border-radius:0 6px 6px 0;margin:22px 0}
+#writing .essay pre{background:var(--active);border:1px solid var(--line);border-radius:6px;padding:15px;overflow:auto;font:13px/1.6 ui-monospace,monospace}
+#writing .essay table{width:100%;border-collapse:collapse;font-size:14px;margin:18px 0}
+#writing .essay th,#writing .essay td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+#writing .essay .match-lab{background:var(--active);border:1px solid var(--line);border-radius:7px;padding:15px;margin:18px 0}#writing .essay .match-lab label{display:inline-block;margin:0 10px 10px 0;font-size:14px}#writing .essay .match-lab select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:4px 8px;border-radius:4px}#writing .essay .match-lab output{display:block;font-weight:600;font-size:14px}#writing .essay .tile-row{display:flex;gap:6px;justify-content:center;margin:15px 0}
+#writing .essay .tile-row span{width:48px;height:48px;display:grid;place-items:center;background:var(--active);border:1px solid var(--line);border-radius:5px;font-weight:600}
+#writing .essay nav{margin-top:30px;padding-top:15px;border-top:1px solid var(--line)}
+@media(max-width:650px){#products .product-feature{grid-template-columns:1fr;gap:15px;padding:23px 0}#products .product-preview{width:100%}#writing .essay h1{font-size:28px}#writing .writing-entry{grid-template-columns:58px minmax(0,1fr);gap:8px}}
+@media(prefers-reduced-motion:reduce){#products a.product-preview{transition:none}}
+
+/* Quiet navigation and a personal, scroll-led homepage. */
+.tabs{gap:18px;justify-content:flex-start}
+.tab{padding:9px 0 11px;border-bottom-width:1px;font-weight:400;background:transparent}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink);font-weight:550}
+.tab:hover{background:transparent;color:var(--ink)}
+#home .intro{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);column-gap:30px;align-items:center}
+#home .intro h1{font-size:clamp(36px,5vw,55px);line-height:1.12;letter-spacing:-.055em;margin-bottom:12px}
+#home .intro .place-line{margin-bottom:17px}
+#home .intro .portrait{float:none;width:100%;margin:0;grid-column:2;grid-row:1;align-self:stretch}
+#home .portrait img{height:100%;max-height:475px;object-fit:cover;object-position:center;border-radius:12px}
+#home .intro::after{display:none}
+#home .intro-copy{grid-column:1;grid-row:1;align-self:center}
+#home .intro-detail{grid-column:1/-1;max-width:690px;margin:36px 0 0}
+#home .intro-detail p{margin-bottom:15px}
+#home .simple-section{max-width:none;border-top:1px solid var(--line);padding:30px 0 4px;margin-top:24px}
+#home .simple-section h2{font-size:27px;letter-spacing:-.035em;margin-bottom:12px}
+#home .simple-section p{max-width:690px}
+#home .community-item{display:grid;grid-template-columns:1fr 2fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
+#home .community-item h3{font-size:17px;margin-bottom:4px}
+#home .community-item p{margin:0;font-size:15px}
+#home .community-item .small{font-size:13px}
+#home .reveal-ready{opacity:0;transform:translateY(18px)}
+#home .reveal-ready.revealed{opacity:1;transform:none;transition:opacity .65s ease,transform .65s ease}
+@media(max-width:650px){.tabs{gap:16px}.tab{padding:8px 0 10px}.tabs{scrollbar-width:thin}#home .intro{display:block}#home .intro .portrait{width:100%;margin:23px 0 0}#home .portrait img{max-height:345px;aspect-ratio:4/3;object-position:center 48%}#home .intro-detail{margin-top:26px}#home .simple-section{padding-top:22px}#home .community-item{grid-template-columns:1fr;gap:5px}}
+@media(prefers-reduced-motion:reduce){#home .reveal-ready,#home .reveal-ready.revealed{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -31,19 +103,22 @@
 <main id="main">
 <section id="home" class="panel" role="tabpanel" aria-labelledby="tab-home">
 <div class="intro">
-<h1>Hi, I'm Akansha.</h1>
-<p class="place-line">Software engineer · California</p>
+<div class="intro-copy"><h1>Hi, I'm Akansha.</h1><p class="place-line">Software engineer · California</p><p>I build software across backend engineering, distributed systems, infrastructure and data. I enjoy understanding how things work and making them reliable as they grow.</p></div>
 <figure class="portrait"><img src="img/akansha-cycling.webp" alt="Akansha outdoors with her bicycle beneath a bright blue sky" width="720" height="960" fetchpriority="high"></figure>
-<p>I'm a software engineer with a background in backend engineering, distributed systems, infrastructure and data. I'm most interested in how systems work under the hood, and how to build them so they remain reliable as they grow.</p>
-<p>At <a href="#work" data-go="work">Enable</a>, I was a founding engineer on the data platform, helping build its foundations from scratch — from orchestration and cloud infrastructure to deployment and developer tooling. Before that, I spent four years at Electronic Arts working on large-scale game telemetry and distributed processing.</p>
-<p>I studied Computer Science Engineering at Kurukshetra University, then moved to Vancouver for my Master's in Data Science at the University of British Columbia.</p>
+<div class="intro-detail" data-reveal><p>At <a href="#work" data-go="work">Enable</a>, I was a founding engineer on the data platform, helping build its foundations from scratch — from orchestration and cloud infrastructure to deployment and developer tooling. Before that, I spent four years at Electronic Arts working on large-scale game telemetry and distributed processing.</p><p>I studied Computer Science Engineering at Kurukshetra University, then moved to Vancouver for my Master's in Data Science at the University of British Columbia.</p></div>
 </div>
-<section class="simple-section">
+<section class="simple-section" data-reveal>
 <h2>What I'm building</h2>
-<p>Outside work, I'm tinkering with <a href="#products" data-go="products">FocusNest, Unposted, DevKit, GitImpact and Game Room</a> — five small products for focus, memories, coding and play.</p>
+<p>Outside work, I'm tinkering with <a href="#products" data-go="products">FocusNest, Game Room, GitImpact, RealCode, DevKit and Unposted</a> — six small products for focus, memories, coding and play.</p>
 <p>I've kept some of my <a href="#projects" data-go="projects">older projects</a> from UBC here, too.</p>
 </section>
-<section class="simple-section">
+<section class="simple-section" data-reveal>
+<h2>Women in computer science</h2>
+<p>Alongside engineering, I actively mentor girls and women in computer science and work to make technical communities more welcoming.</p>
+<div class="community-item"><div><h3>Women in Data Science (WiDS)</h3><p class="small">Vancouver, Canada</p></div><p>Co-host and Ambassador for the Women in Data Science Conference, an annual technical conference that inspires and educates data scientists and engineers worldwide, regardless of gender, while supporting women in the field.</p></div>
+<div class="community-item"><div><h3>Mentor 100k Women</h3><p class="small">Nextplay.ai</p></div><p>Mentoring women in computer science and encouraging the next generation of engineers.</p></div>
+</section>
+<section class="simple-section" data-reveal>
 <h2>Outside of work</h2>
 <p>I grew up in India, lived in Vancouver and Toronto, and now live in California. I enjoy biking along the West Coast, photography, travelling, swimming and trekking. In August 2021, I took part in the <a href="#about" data-go="about">Great Cycle Challenge</a>, with a goal of riding 200 km in support of children with cancer.</p>
 <p>I started this website in 2019. It's a place for my <a href="#writing" data-go="writing">writing</a>, things I've built and whatever I'm learning along the way.</p>
@@ -51,12 +126,13 @@
 <div class="simple-links"><a href="mailto:akanshavashisth@gmail.com">Email</a><a href="https://github.com/akanshaVashisth">GitHub</a><a href="https://www.linkedin.com/in/akanshavashisth/">LinkedIn</a><a href="https://akanshavashisth.github.io/about.html">My 2019 website</a></div>
 </section>
 <section id="products" class="panel" role="tabpanel" aria-labelledby="tab-products" hidden>
-<div class="heading"><h1>Products</h1><p>A place for the things I am making outside work.</p></div>
-<article class="product-feature"><h2>Game Room</h2><p>Play original games and timeless favorites, learn the rules, and explore the math behind each game. Built for solo play and game nights with friends.</p><p class="small">Social arcade and game learning.</p><p><a href="https://game-room-akansha.netlify.app">Try Game Room ↗</a></p></article>
-<article class="product-feature"><h2>FocusNest</h2><p>A quiet corner of the internet for focused work. Set a Pomodoro or a longer session, mix ambient sounds and keep track of your time on your own device.</p><p class="small">A focus timer and ambient sound space.</p><p><a href="https://focusnest.akanshavashisth.com">Try FocusNest ↗</a></p></article>
-<article class="product-feature"><h2>Unposted</h2><p>What about all the photos that never make it to Instagram? I'm building a quieter place to revisit them, without worrying about what to post or how to caption it.</p><p class="small">A personal photo and video library.</p><p><a href="https://unposted.akanshavashisth.com">Try Unposted ↗</a></p></article>
-<article class="product-feature"><h2>DevKit</h2><p>I wanted one place for the little developer utilities I reach for while coding. DevKit brings them together in a browser-based workspace.</p><p class="small">Developer tools.</p><p><a href="https://devkit.akanshavashisth.com">Try DevKit ↗</a></p></article>
-<article class="product-feature"><h2>GitImpact</h2><p>See how a code change could affect the rest of a repository. GitImpact maps real dependencies and highlights potentially impacted files and tests before you merge.</p><p class="small">Code dependency and pull request impact analysis.</p><p><a href="https://gitimpact-akansha.carveddish16.chatgpt.site">Try GitImpact ↗</a></p></article>
+<div class="heading"><h1>Products</h1><p>Small things I build out of curiosity, everyday problems, and a love of making.</p></div>
+<article class="product-feature"><div><h2>FocusNest</h2><p>A quiet space for deep work. Set a focus session, mix ambient sounds and keep track of your time on your own device.</p><a class="product-link" href="https://focusnest.akanshavashisth.com">Open FocusNest ↗</a></div><figure class="product-preview timer-demo"><div class="mini-demo"><div class="timer-face"><span id="showcase-time" role="timer" aria-label="Time remaining">25:00</span><small>Focus</small></div><div class="demo-controls"><button type="button" id="showcase-start">Start</button><button type="button" id="showcase-reset">Reset</button></div></div><figcaption class="preview-caption">Working timer demo · no audio</figcaption></figure></article>
+<article class="product-feature"><div><h2>Game Room</h2><p>A little more play. Discover puzzles and strategy games, bring friends together, and explore the mathematics and engineering behind the rules.</p><a class="product-link" href="https://game-room-akansha.netlify.app">Open Game Room ↗</a></div><a class="product-preview" href="https://game-room-akansha.netlify.app" aria-label="Open Game Room"><img src="img/products/game-room.webp" alt="Game Room landing page with illustrated game artwork" width="780" height="312" loading="lazy" decoding="async"><span class="preview-caption">Product preview</span></a></article>
+<article class="product-feature"><div><h2>GitImpact</h2><p>Understand how a code change might ripple through a repository. Trace dependencies and discover relevant tests before merging.</p><a class="product-link" href="https://gitimpact-akansha.carveddish16.chatgpt.site">Open GitImpact ↗</a></div><a class="product-preview" href="https://gitimpact-akansha.carveddish16.chatgpt.site" aria-label="Open GitImpact"><img src="img/products/gitimpact.webp" alt="GitImpact workspace showing its built-in checkout-service dependency graph" width="780" height="480" loading="lazy" decoding="async"><span class="preview-caption">Built-in example workspace</span></a></article>
+<article class="product-feature"><div><h2>RealCode</h2><p>Practice real engineering problems, evolve solutions through multiple stages, and run Python tests at your own pace.</p><a class="product-link" href="https://realcode-dev.netlify.app">Open RealCode ↗</a></div><a class="product-preview" href="https://realcode-dev.netlify.app" aria-label="Open RealCode"><img src="img/products/realcode.webp" alt="RealCode clinic availability challenge with Python editor and tests" width="780" height="503" loading="lazy" decoding="async"><span class="preview-caption">Product preview</span></a></article>
+<article class="product-feature"><div><h2>DevKit</h2><p>Browser-based tools for everyday engineering: JSON, SQL joins, timestamps, encoding, retries and more.</p><a class="product-link" href="https://devkit.akanshavashisth.com">Open DevKit ↗</a></div><figure class="product-preview"><div class="mini-demo json-demo"><label for="showcase-json">JSON Canvas · try it</label><textarea id="showcase-json" spellcheck="false">{"project":"devkit","ready":true}</textarea><div class="demo-controls"><button type="button" id="showcase-format">Format JSON</button></div><output id="showcase-json-result" role="status">Runs locally in your browser.</output></div><figcaption class="preview-caption">Working JSON formatting demo</figcaption></figure></article>
+<article class="product-feature"><div><h2>Unposted</h2><p>A personal photo and video library for the memories that never make it to social media. Collect them privately, on your device.</p><a class="product-link" href="https://unposted.akanshavashisth.com">Open Unposted ↗</a></div><a class="product-preview" href="https://unposted.akanshavashisth.com" aria-label="Open Unposted"><img src="img/products/unposted.webp" alt="Unposted library home with coastal photograph" width="780" height="441" loading="lazy" decoding="async"><span class="preview-caption">Product preview</span></a></article>
 </section>
 <section id="books" class="panel" role="tabpanel" aria-labelledby="tab-books" hidden>
 <div class="heading"><h1>Books</h1><p>A little bookshelf of titles from my reading list.</p></div>
@@ -159,7 +235,89 @@
 <a href="img/photography/photo-0691.webp" target="_blank" rel="noopener" aria-label="Open larger photo: Colorful red building beside a garden"><img src="img/photography/photo-0691.webp" alt="Colorful red building beside a garden" width="1080" height="1440" loading="lazy" decoding="async"></a></div>
 </div>
 </section>
-<section id="writing" class="panel" role="tabpanel" aria-labelledby="tab-writing" hidden><div class="heading"><h1>Writing</h1><p>My older writing from university. I’ll add new posts as I write them.</p></div><div class="list"><div class="writing-controls"><input type="search" id="writing-search" placeholder="Search writing" aria-label="Search writing"></div><div id="article-list" class="writing-list"><details><summary>Embrace the risks and power <small>2019</small></summary><div class="detail"><p>On surveillance, data products and customer confidentiality.</p><a href="https://akanshavashisth.github.io/knit/privacy.html">Read the original →</a></div></details><details><summary>Open Source <small>From the archive</small></summary><div class="detail"><p>Early notes on surveillance and privacy.</p><a href="https://github.com/akanshaVashisth/akanshavashisth.github.io/blob/2a38d199611694d0ebe11ad6b30ee7fc5808e0a4/_posts/open-source.md">Read the original →</a></div></details></div><p class="empty" id="writing-empty" hidden>No matching pieces.</p></div></section>
+<section id="writing" class="panel" role="tabpanel" aria-labelledby="tab-writing" hidden><div id="writing-index-view"><div class="heading"><h1>Writing</h1><p>Notes on engineering, mathematics, and the things I am learning.</p></div><div class="writing-index"><h2 class="writing-year">2026</h2><div class="writing-entry"><time datetime="2026-12-30">Dec 30</time><a href="#writing/dobble">Why every pair of Dobble-style cards has one match</a></div><div class="writing-entry"><time datetime="2026-12-30">Dec 30</time><a href="#writing/2048">2048 and the conservation of tiles</a></div><div class="writing-entry"><time datetime="2026-12-30">Dec 30</time><a href="#writing/catan">Catan: the probability behind a settlement</a></div><div class="writing-entry"><time datetime="2026-12-30">Dec 30</time><a href="#writing/minesweeper">Minesweeper as a constraint problem</a></div><h2 class="writing-year">2019</h2><div class="writing-entry"><span class="date">2019</span><a href="https://akanshavashisth.github.io/knit/privacy.html">Embrace the risks and power</a></div><h2 class="writing-year">From the archive</h2><div class="writing-entry"><span class="date">Archive</span><a href="https://github.com/akanshaVashisth/akanshavashisth.github.io/blob/2a38d199611694d0ebe11ad6b30ee7fc5808e0a4/_posts/open-source.md">Open Source</a></div></div></div><article class="essay" data-essay="dobble" hidden><a href="#writing">← All writing</a><h1 tabindex="-1">Why every pair of Dobble-style cards has one match</h1><div class="essay-meta"><time datetime="2026-12-30">December 30, 2026</time> · Geometry · Combinatorics</div>
+<div class="takeaway"><strong>The central idea.</strong> A matching deck is a finite geometry in disguise. Its cards must intersect in one symbol, and a balanced construction is governed by a surprisingly small equation.</div>
+<p>Suppose we are designing a matching game from scratch. We want each round to have a unique answer, no matter which two cards are drawn. Rather than repeatedly shuffling artwork and hoping for the best, we can turn this into a problem about sets.</p>
+<h2>A deck as a set system</h2>
+<p>Represent each card by a set of symbols. For distinct cards A and B, require |A ∩ B| = 1. A single ubiquitous symbol could satisfy that condition, so let us impose a stronger, balanced model: each pair of distinct symbols occurs together on precisely one card, each card holds k symbols, and each symbol appears k times.</p>
+<p>Fix a symbol. Its k cards each introduce k − 1 other symbols, with no duplicates. The total number of symbols is therefore <strong>v = 1 + k(k − 1)</strong>. Counting the incidences from both directions gives bk = vk, so the number b of cards equals v.</p>
+<table><thead><tr><th>Symbols per card</th><th>Full balanced deck</th><th>Distinct card pairs</th></tr></thead><tbody><tr><td>3</td><td>7</td><td>21</td></tr><tr><td>4</td><td>13</td><td>78</td></tr><tr><td>8</td><td>57</td><td>1,596</td></tr></tbody></table>
+<h2>Seven cards you can verify by hand</h2>
+<p>Label seven symbols A through G. A small balanced example is:</p>
+<pre>ABC   ADE   AFG
+BDF   BEG   CDG   CEF</pre>
+<div class="match-lab"><label>Card A <select id="match-a"><option>ABC</option><option>ADE</option><option>AFG</option><option>BDF</option><option>BEG</option><option>CDG</option><option>CEF</option></select></label><label>Card B <select id="match-b"><option>ABC</option><option selected>ADE</option><option>AFG</option><option>BDF</option><option>BEG</option><option>CDG</option><option>CEF</option></select></label><output id="match-result" role="status">Shared symbol: A</output></div>
+<p>Pick any two triples: exactly one letter occurs in both. Each letter occurs three times. This structure is known as the Fano plane. It is a useful test fixture because all 21 intersections can be checked without a large deck.</p>
+<h2>Constructing instead of guessing</h2>
+<p>For prime q, label q² symbols with coordinate pairs (x, y) modulo q. Every equation y = mx + c gives a card of q points. Include the q vertical lines x = c. Add a direction symbol to every card of the same slope (including vertical), then add one final card containing only the q + 1 direction symbols. Now parallel cards intersect in a direction symbol; nonparallel cards intersect at a unique grid point. Arithmetic modulo a prime makes every nonzero difference invertible.</p>
+<p>There are q² + q + 1 cards, each with q + 1 symbols. At q = 7, the full construction has 57 cards. Removing cards preserves the one-match condition for those remaining, although exact balance may be lost. Prime powers also work with finite fields; arbitrary composite moduli cannot simply be substituted.</p>
+<h2>How to trust the generator</h2>
+<p>The important part of a game engine is not the artwork but the invariant. Check every pair before using a generated deck:</p>
+<pre>from itertools import combinations
+
+def valid(cards):
+    return all(len(set(a) &amp; set(b)) == 1
+               for a, b in combinations(cards, 2))</pre>
+<p>For a full 57-card example this means 1,596 pair checks. The test is tiny compared with the cost of shipping a deck that occasionally has no answer. A good game is a reminder that mathematics can replace a whole category of bugs.</p>
+<p><a href="https://game-room-akansha.netlify.app/">Explore the original matching variant in Game Room ↗</a></p>
+<nav><a href="#writing">← All writing</a></nav></article><article class="essay" data-essay="2048" hidden><a href="#writing">← All writing</a><h1 tabindex="-1">2048 and the conservation of tiles</h1><div class="essay-meta"><time datetime="2026-12-30">December 30, 2026</time> · Algorithms · Invariants</div>
+<div class="takeaway"><strong>The central idea.</strong> Sliding and merging preserve total tile value before a new tile appears. That gives us a powerful correctness check and explains why move ordering matters.</div>
+<p>A board full of powers of two looks like a simple puzzle. Underneath it is a small state machine operating on rows and columns. The interesting engineering question is how to express a move once, instead of writing four nearly identical algorithms.</p>
+<h2>A move is a transformation</h2>
+<p>Take a row [2, 0, 2, 2]. Moving left first removes gaps, then merges equal adjacent values, then restores the empty space. A newly merged tile cannot merge again in the same move.</p>
+<div class="tile-row"><span>2</span><span>0</span><span>2</span><span>2</span></div>
+<p style="text-align:center">↓ compress, merge, pad</p>
+<div class="tile-row"><span>4</span><span>2</span><span>0</span><span>0</span></div>
+<p>The input sum is 6 and the output sum is 6. This is always true for a binary merge because x + x = 2x. Added tiles are a separate transition, so the board sum increases only by their values.</p>
+<h2>One function, four directions</h2>
+<pre>def merge_left(row):
+    tiles = [v for v in row if v]
+    out = []
+    i = 0
+    while i &lt; len(tiles):
+        if i+1 &lt; len(tiles) and tiles[i] == tiles[i+1]:
+            out.append(tiles[i] * 2)
+            i += 2
+        else:
+            out.append(tiles[i])
+            i += 1
+    return out + [0] * (len(row) - len(out))</pre>
+<p>Right is left applied to a reversed row and reversed again. Up and down use columns. For an n × n board, a move visits O(n²) cells; the row helper uses O(n) temporary space. This decomposition makes testing a directional move straightforward.</p>
+<h2>Why greed is not enough</h2>
+<p>A move that immediately merges two tiles may destroy a useful alignment. A full lookahead tree branches into player moves and possible random tile placements. Expectimax evaluates decisions by maximizing the player's options and averaging the chance outcomes using their probabilities. Searching deeply is expensive, so a heuristic can reward empty cells, monotonic gradients and large tiles near stable edges.</p>
+<p>The aim is not to guarantee a winning strategy but to preserve options. Game heuristics are a compact example of the same tradeoff engineers face when balancing short-term gains against future flexibility.</p>
+<nav><a href="#writing">← All writing</a></nav></article><article class="essay" data-essay="catan" hidden><a href="#writing">← All writing</a><h1 tabindex="-1">Catan: the probability behind a settlement</h1><div class="essay-meta"><time datetime="2026-12-30">December 30, 2026</time> · Probability · Strategy</div>
+<div class="takeaway"><strong>The central idea.</strong> A high-value settlement is not simply the one with the most numbers. Expected production depends on the distribution of two dice and on how much resources can be used together.</div>
+<p>Imagine choosing between two intersections on a hexagonal board. One borders numbers 6, 9 and 12. Another borders 5, 8 and 10. Which has the stronger production potential? We can answer the first part without knowing anything about opponents or trade.</p>
+<h2>Two dice are not uniform</h2>
+<p>Two fair six-sided dice have 36 equally likely ordered outcomes. The middle sums can be formed in more ways than the edges.</p>
+<table><thead><tr><th>Sum</th><th>Ways out of 36</th></tr></thead><tbody><tr><td>2 / 12</td><td>1 each</td></tr><tr><td>3 / 11</td><td>2 each</td></tr><tr><td>4 / 10</td><td>3 each</td></tr><tr><td>5 / 9</td><td>4 each</td></tr><tr><td>6 / 8</td><td>5 each</td></tr><tr><td>7</td><td>6</td></tr></tbody></table>
+<p>Ignoring interruptions, special rules and opponents, the first intersection has expected production (5 + 4 + 1)/36 = 10/36 units per roll; the second has (4 + 5 + 3)/36 = 12/36. Over 36 rolls those expectations are 10 and 12, not promises.</p>
+<h2>Quantity is not the whole story</h2>
+<p>Resources are complements. A player needing one wood and one brick does not benefit equally from two wood. A portfolio of numbers with comparable expected yield can behave very differently depending on which resources those numbers produce.</p>
+<p>Repeated adjacent numbers also make production bursty: one roll might pay twice, and many rolls might pay nothing. Distinct numbers spread outcomes across more dice sums. For independent repeated rolls, the probability that a specific sum with probability p fails to appear in t turns is (1 − p)<sup>t</sup>. Even strong numbers can stay silent for many turns.</p>
+<h2>What a simulator should measure</h2>
+<p>Simulate rolls separately from board state. Collect both the mean resource count and the distribution of waiting times for a target bundle. Then compare several strategies across the same seeded random sequences. This makes the comparison fair and the results reproducible.</p>
+<p>The useful lesson is that expectation answers only one question. Variance, trade and constraints determine whether production becomes progress.</p>
+<nav><a href="#writing">← All writing</a></nav></article><article class="essay" data-essay="minesweeper" hidden><a href="#writing">← All writing</a><h1 tabindex="-1">Minesweeper as a constraint problem</h1><div class="essay-meta"><time datetime="2026-12-30">December 30, 2026</time> · Logic · Conditional probability</div>
+<div class="takeaway"><strong>The central idea.</strong> Each revealed number is a small equation. Comparing overlapping equations often reveals safe cells that neither clue can solve on its own.</div>
+<p>Every covered square has a hidden Boolean value: 1 for a mine, 0 otherwise. A clue specifies the sum of these values in its neighboring squares. Rather than guessing which square looks suspicious, write down the constraints.</p>
+<h2>Subtract what you know</h2>
+<p>Suppose two clues tell us that a + b = 1 and a + b + c = 1. Subtracting the first from the second produces c = 0. That square is safe. If the second clue had instead been 2, then c = 1 and we would know it contains a mine.</p>
+<p>These two simple equations reveal the value of c without deciding whether a or b is the mine. This is the reason overlapping information matters more than considering clues independently.</p>
+<h2>When deduction runs out</h2>
+<p>Sometimes several assignments remain consistent. For a frontier of m unknown cells, brute force can consider 2<sup>m</sup> assignments, rejecting those that violate any clue. The probability of a cell being a mine can be estimated by counting its occurrences across valid configurations, conditional on the chosen distribution over hidden boards.</p>
+<p>When the total mine count is known, configurations with different numbers of frontier mines need weights based on how many ways remaining mines can be placed outside the frontier. Uniformly counting frontier assignments alone may produce the wrong probabilities.</p>
+<h2>Build the model carefully</h2>
+<pre>def safe_subset(cells_a, mines_a, cells_b, mines_b):
+    if not cells_a &lt;= cells_b:
+        return set()
+    if mines_a == mines_b:
+        return cells_b - cells_a
+    return set()</pre>
+<p>The subset rule assumes both clues have already had confirmed mines removed and the counts adjusted. Use it iteratively alongside the obvious rules: zero remaining mines means all unknown neighbors are safe; a count equal to the unknown-neighbor count means every neighbor is a mine.</p>
+<p>Solving the frontier can be made smaller by splitting disconnected components. But games can still force a guess, and a solver should say when no guaranteed move exists. That honesty is as important as finding the clever deduction.</p>
+<nav><a href="#writing">← All writing</a></nav></article></section>
 <section id="projects" class="panel" role="tabpanel" aria-labelledby="tab-projects" hidden><div class="heading"><h1>Projects</h1><p>A few things I built during my Master's at UBC, kept here from the first version of this website.</p></div><div class="list">
 <div class="list-row"><div class="date">2019</div><div><h3><a href="https://github.com/akanshaVashisth/Marshall_violent_crimes">US city crime visualization →</a></h3><p>A Shiny dashboard for exploring crime data across US jurisdictions.</p></div></div>
 <div class="list-row"><div class="date">2019</div><div><h3><a href="https://github.com/akanshaVashisth/survey_arrival_time">Arrival time analysis →</a></h3><p>An analysis of transportation, campus distance and lecture arrival times.</p></div></div>
@@ -181,11 +339,26 @@ const root=document.documentElement,theme=document.getElementById('theme'),media
 function syncTheme(){const dark=root.dataset.theme?root.dataset.theme==='dark':media.matches;root.dataset.theme=dark?'dark':'light';theme.textContent=dark?'☀':'☾';theme.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme')}
 theme.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('av-theme',root.dataset.theme)}catch{}syncTheme()};
 const tabs=[...document.querySelectorAll('[role=tab]')],panels=[...document.querySelectorAll('[role=tabpanel]')];
-function showTab(id,{push=false,focus=false}={}){if(!tabs.some(t=>t.dataset.tab===id))id='home';tabs.forEach(t=>{let active=t.dataset.tab===id;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1;if(active&&focus)t.focus()});panels.forEach(p=>p.hidden=p.id!==id);if(push&&location.hash!=='#'+id)history.pushState(null,'','#'+id)}
-tabs.forEach((t,i)=>{t.onclick=()=>showTab(t.dataset.tab,{push:true});t.onkeydown=e=>{let n;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();showTab(tabs[n].dataset.tab,{push:true,focus:true})}});
+function showTab(id,{push=false,focus=false}={}){const essayId=id.startsWith('writing/')?id.slice(8):'';if(essayId)id='writing';if(!tabs.some(t=>t.dataset.tab===id))id='home';tabs.forEach(t=>{let active=t.dataset.tab===id;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1;if(active&&focus)t.focus()});panels.forEach(p=>p.hidden=p.id!==id);const essays=[...document.querySelectorAll('#writing [data-essay]')];const essay=id==='writing'?essays.find(a=>a.dataset.essay===essayId):null;document.getElementById('writing-index-view').hidden=!!essay;essays.forEach(a=>a.hidden=a!==essay);if(essay)essay.querySelector('h1').focus({preventScroll:true});if(push&&location.hash!=='#'+id)history.pushState(null,'','#'+id)}
+tabs.forEach((t,i)=>{t.onclick=()=>{showTab(t.dataset.tab,{push:true});window.scrollTo({top:0,behavior:"instant"})};t.onkeydown=e=>{let n;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();showTab(tabs[n].dataset.tab,{push:true,focus:true})}});
 document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();showTab(a.dataset.go,{push:true,focus:true});window.scrollTo(0,0)});
 window.addEventListener('popstate',()=>showTab(location.hash.slice(1)));window.addEventListener('hashchange',()=>showTab(location.hash.slice(1)));
-const search=document.getElementById('writing-search'),articles=[...document.querySelectorAll('#article-list details')],empty=document.getElementById('writing-empty');search.addEventListener('input',()=>{let q=search.value.trim().toLowerCase();let shown=0;articles.forEach(a=>{a.hidden=!a.textContent.toLowerCase().includes(q);if(!a.hidden)shown++});empty.hidden=shown>0});
+const timerFace=document.getElementById('showcase-time'), startTimer=document.getElementById('showcase-start');
+let remaining=1500000, deadline=0, tickId=null;
+function paintTimer(){const sec=Math.ceil(remaining/1000);timerFace.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')}
+function tickTimer(){remaining=Math.max(0,deadline-Date.now());paintTimer();if(!remaining){clearInterval(tickId);tickId=null;startTimer.textContent='Start'}}
+startTimer.addEventListener('click',()=>{if(tickId!==null){tickTimer();clearInterval(tickId);tickId=null;startTimer.textContent='Start'}else{if(!remaining)remaining=1500000;deadline=Date.now()+remaining;tickId=setInterval(tickTimer,200);startTimer.textContent='Pause';paintTimer()}});
+document.getElementById('showcase-reset').addEventListener('click',()=>{clearInterval(tickId);tickId=null;remaining=1500000;startTimer.textContent='Start';paintTimer()});
+document.getElementById('showcase-format').addEventListener('click',()=>{const input=document.getElementById('showcase-json'),status=document.getElementById('showcase-json-result');try{input.value=JSON.stringify(JSON.parse(input.value),null,2);status.textContent='Valid JSON · formatted'}catch{status.textContent='Invalid JSON · check your input'}});
+const matchA=document.getElementById('match-a'),matchB=document.getElementById('match-b'),matchResult=document.getElementById('match-result');
+function displayMatch(){matchResult.textContent=matchA.value===matchB.value?'Choose two different cards.':'Shared symbol: '+[...matchA.value].filter(c=>matchB.value.includes(c)).join(', ')}
+matchA.addEventListener('change',displayMatch);matchB.addEventListener('change',displayMatch);
+document.querySelectorAll('#writing a[href^="#writing"]').forEach(a=>a.addEventListener('click',()=>{window.scrollTo(0,0)}));
+// Enhance only below-fold Home sections. Content stays visible without JavaScript.
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target)}}),{threshold:.08});
+ document.querySelectorAll('#home [data-reveal]').forEach(el=>{el.classList.add('reveal-ready');observer.observe(el)});
+}
 syncTheme();showTab(location.hash.slice(1));if(media.addEventListener)media.addEventListener('change',()=>{if(!localStorage.getItem('av-theme')){delete root.dataset.theme;syncTheme()}});
 </script></body></html>
 
