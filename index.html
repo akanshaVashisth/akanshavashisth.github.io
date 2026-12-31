@@ -126,8 +126,28 @@
 /* Conference and work photo essays */
 .wids-years{margin:38px 0 48px;padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.wids-years h2{font-size:clamp(24px,4vw,34px);letter-spacing:-.04em;margin:6px 0 12px}.wids-years>p{max-width:620px;color:var(--muted);margin-bottom:22px}.wids-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.wids-gallery figure,.ea-memory{margin:0}.wids-gallery .wids-wide{grid-column:1/-1}.wids-gallery a{display:block;overflow:hidden}.wids-gallery img,.ea-memory img{display:block;width:100%;height:auto;transition:transform .45s cubic-bezier(.2,.7,.2,1)}.wids-gallery a:hover img{transform:scale(1.025)}.ea-memory{max-width:620px;margin-top:20px}.ea-memory figcaption{font-size:13px;color:var(--muted);margin-top:6px}@media(max-width:520px){.wids-gallery{grid-template-columns:1fr;gap:12px}}@media(prefers-reduced-motion:reduce){.wids-gallery img{transition:none}.wids-gallery a:hover img{transform:none}}
 
-/* Compact Work and Talks photographs: retain full frames without oversized images. */
-#talks .talk-entry figure{max-width:235px}#talks .talk-photos{gap:12px}#talks .talk-entry img{max-height:185px;width:auto;max-width:100%;object-fit:contain}#talks .talk-entry figcaption{max-width:235px}.wids-gallery{max-width:590px;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:center}.wids-gallery .wids-wide{grid-column:auto}.wids-gallery img{width:100%;height:auto;max-height:150px;object-fit:contain}.ea-memory{max-width:280px}.enable-memories{margin-top:22px}.enable-memories h3{font-size:16px;font-weight:600;letter-spacing:-.015em;margin:0 0 12px}.enable-gallery{max-width:490px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center}.enable-gallery figure{margin:0}.enable-gallery a{display:flex;align-items:center;justify-content:center}.enable-gallery img{display:block;max-width:100%;width:auto;height:auto;max-height:220px;border-radius:4px;transition:opacity .2s}.enable-gallery a:hover img{opacity:.85}@media(max-width:520px){#talks .talk-entry figure{max-width:210px}.wids-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.wids-gallery img{max-height:120px}.enable-gallery{gap:9px}.enable-gallery img{max-height:180px}.ea-memory{max-width:245px}}@media(prefers-reduced-motion:reduce){.enable-gallery img{transition:none}}
+/* Medium editorial photographs with uncropped images and responsive galleries. */
+#work .work-block{max-width:none;padding:30px 0 36px}
+#work .work-block>p,#work .work-block>details{max-width:680px}
+#talks .talk-entry{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px}
+#talks .talk-entry figure{max-width:340px}
+#talks .talk-photos{gap:18px}
+#talks .talk-entry img{width:100%;height:auto;max-height:255px;object-fit:contain;object-position:left center}
+#talks .talk-entry figcaption{max-width:340px}
+.wids-gallery{max-width:700px;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.wids-gallery .wids-wide{grid-column:auto}
+.wids-gallery img{width:100%;height:auto;max-height:230px;object-fit:contain;object-position:center}
+.ea-memory{max-width:390px;margin-top:24px}
+.enable-memories{margin-top:25px}
+.enable-memories h3{font-size:17px;font-weight:600;letter-spacing:-.015em;margin:0 0 15px}
+.enable-gallery{max-width:640px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.enable-gallery figure{margin:0;min-width:0}
+.enable-gallery a{display:flex;align-items:center;justify-content:center}
+.enable-gallery img{display:block;max-width:100%;width:auto;height:auto;max-height:285px;border-radius:4px;transition:opacity .2s}
+.enable-gallery a:hover img{opacity:.85}
+@media(max-width:650px){#talks .talk-entry{grid-template-columns:1fr;gap:16px;padding:25px 0 30px}#talks .talk-entry figure{max-width:340px;justify-self:start}#talks .talk-photos{justify-items:start}.ea-memory{max-width:360px}}
+@media(max-width:520px){#work .work-block{padding:24px 0 30px}.wids-gallery,.enable-gallery{gap:12px}.wids-gallery img{max-height:180px}.enable-gallery img{max-height:240px}.ea-memory{max-width:min(100%,330px)}#talks .talk-entry img{max-height:240px}}
+@media(prefers-reduced-motion:reduce){.enable-gallery img{transition:none}}
 </style>
 </head>
 <body>
